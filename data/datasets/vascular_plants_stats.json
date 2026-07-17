@@ -1,0 +1,14 @@
+{
+  "total_vascular_plant_species": 391000,
+  "total_tree_species": 73000,
+  "global_trees_individuals": 3040000000000,
+  "globaltreesearch_accepted_trees": 60065,
+  "top_families_trees": [
+    {"family": "Fabaceae", "species": 5300},
+    {"family": "Rubiaceae", "species": 3100},
+    {"family": "Myrtaceae", "species": 2900}
+  ],
+  "endemism": "58% single-country endemics",
+  "sources": ["BGCI GlobalTreeSearch 2017", "WFO Plant List", "PNAS 2022 GFBI study"],
+  "last_updated": "2026-07-17"
+}

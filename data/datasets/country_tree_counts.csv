@@ -1,0 +1,11 @@
+Country,Number_of_Trees_Billions,Forest_Cover_Percent,Top_Tree_Families,Data_Source
+Russia,642,49.4,Pinaceae;Betulaceae,"8billiontrees.com; Crowther et al."
+Canada,318,38.2,Pinaceae;Salicaceae,"Global Forest Watch"
+Brazil,302,59.0,Fabaceae;Myrtaceae,"Amazon inventory"
+United States,228,33.9,Pinaceae;Fagaceae,"USFS FIA"
+China,140,22.2,Pinaceae;Fagaceae,"National Forest Inventory"
+Democratic Republic of Congo,101,67.0,Fabaceae;Moraceae,"GFBI"
+Indonesia,81,49.9,Dipterocarpaceae;Myrtaceae,"FAO FRA"
+Australia,77,17.0,Myrtaceae;Fabaceae,"Australian National Forest"
+India,55,24.0,Fabaceae;Combretaceae,"India State of Forest Report"
+Rest of World,1990,,"Various","Crowther 2015; GFBI 2022"
